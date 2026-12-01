@@ -1,7 +1,7 @@
 ### Hi there 👋!
 
 - 🔭 I'm a Software Engineer | Competitive Programmer | Java, DevOps & Cloud technologies enthusiast.
-- 🌱 Learning new technologies, and ready for any new opportunities.
+- 🌱 Learning new technologies, and ready for new opportunities.
 - 📫 Reach me at: myboumehdi.2002@gmail.com
 <br>
 <p align="center">
